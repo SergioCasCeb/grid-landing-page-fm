@@ -1,0 +1,112 @@
+@forward 'global';
+
+/**** Header ****/
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-4);
+    border-bottom: var(--border-sm) solid var(--clr-neutral-200);
+    padding: var(--space-4) var(--space-6);
+
+    .logo {
+        display: flex;
+        align-items: center;
+        gap: var(--space-1);
+
+        &__circle {
+            width: .5rem;
+            height: .5rem;
+            border-radius: var(--radius-full);
+            background-color: var(--clr-neutral-0);
+        }
+
+        &__text {
+            font-size: var(--fs-sm);
+            font-weight: var(--fw-medium);
+        }
+    }
+
+    .nav-btn {
+        width: 2rem;
+        height: 2rem;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: var(--space-2);
+        border-radius: var(--radius-sm);
+        border: var(--border-sm) solid transparent;
+        background-color: transparent;
+        cursor: pointer;
+        transition: border-color 150ms ease-in-out;
+
+        &:hover {
+            border-color: var(--clr-neutral-200);
+        }
+
+        &__line {
+            width: 1rem;
+            height: 2px;
+            background-color: var(--clr-neutral-0);
+            border-radius: 50vw;
+        }
+    }
+}
+
+
+/**** Main ****/
+
+// Sections
+.sections {
+    display: grid;
+    grid-template-columns: 1fr;
+
+    .info-section {
+        &:not(:last-child) {
+            border-bottom: var(--border-sm) solid var(--clr-neutral-200);
+        }
+
+        &:hover {
+            background-color: var(--clr-primary-600);
+        }
+
+        &__link {
+            min-height: 20rem;
+            padding: var(--space-12) var(--space-6);
+            transition: background-color 150ms ease-in-out;
+        }
+
+        &--main {
+            a {
+                display: grid;
+                place-items: center;
+            }
+        }
+
+
+        &__title {
+            font-size: 2.5rem;
+            font-weight: var(--fw-medium);
+            line-height: var(--lh-extra-tight);
+            margin-bottom: var(--space-6);
+        }
+
+        &__sub-title {
+            font-size: var(--fs-md);
+            line-height: var(--lh-normal);
+            font-weight: var(--fw-regular);
+            color: var(--clr-neutral-100);
+        }
+
+        &--secondary {
+            a {
+                height: 100%;
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+            }
+
+        }
+    }
+}
