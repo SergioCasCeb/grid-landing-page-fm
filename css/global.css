@@ -186,14 +186,18 @@ body {
 }
 
 footer {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: start;
+  padding: var(--space-3) var(--space-6);
   font-size: var(--fs-xs);
-  color: var(--clr-primary-950);
-  text-align: center;
 }
 footer a {
-  color: var(--clr-primary-accent);
+  color: var(--clr-neutral-200);
   text-decoration: none;
 }
 footer a:hover {
   text-decoration: underline;
+  color: var(--clr-neutral-0);
 }/*# sourceMappingURL=global.css.map */
