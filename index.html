@@ -19,6 +19,8 @@
 
 
   <link rel="stylesheet" href="./css/style.css">
+
+  <script src="./js/main.js" defer></script>
 </head>
 
 <body>
@@ -27,12 +29,23 @@
       <div class="logo__circle"></div>
       <div class="logo__text">Bridge Collective</div>
     </div>
-    <button class="nav-btn" type="button" aria-label="Toggle navigation">
+    <button class="nav-btn" type="button" aria-label="Toggle navigation" id="nav-btn">
       <div class="nav-btn__line nav-btn__line--top"></div>
       <div class="nav-btn__line nav-btn__line--bottom"></div>
     </button>
   </header>
   <main>
+    <div class="mask" id="mask"></div>
+    <nav class="nav" id="navigation">
+      <ul class="nav__list">
+        <li class="nav__item"><a href="#" class="nav__link">About</a></li>
+        <li class="nav__item"><a href="#" class="nav__link">Our Work</a></li>
+        <li class="nav__item"><a href="#" class="nav__link">Partners</a></li>
+        <li class="nav__item"><a href="#" class="nav__link">Annual Report</a></li>
+        <li class="nav__item"><a href="#" class="nav__link">Donate</a></li>
+      </ul>
+    </nav>
+
     <div class="container sections">
       <section class="info-section info-section--main">
         <a href="#" class="info-section__link">

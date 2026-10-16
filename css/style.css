@@ -51,6 +51,10 @@ figcaption {
   text-wrap: pretty;
 }
 
+ul {
+  list-style: none;
+}
+
 a {
   text-decoration: none;
   color: inherit;
@@ -196,11 +200,15 @@ footer {
 footer a {
   color: var(--clr-neutral-200);
   text-decoration: none;
-  transition: color 150ms ease-in-out;
 }
 footer a:hover {
   text-decoration: underline;
   color: var(--clr-neutral-0);
+}
+
+/*** Utilities ***/
+.no-scroll {
+  overflow: hidden;
 }
 
 /**** Header ****/
@@ -245,13 +253,86 @@ header .nav-btn:hover {
   border-color: var(--clr-neutral-200);
 }
 header .nav-btn__line {
-  width: 1rem;
+  width: 1.125rem;
   height: 2px;
   background-color: var(--clr-neutral-0);
   border-radius: 50vw;
+  transform-origin: center;
+  transition: transform 150ms ease-in-out;
+}
+header .nav-btn--active .nav-btn__line--top {
+  transform: translateY(5px) rotate(45deg);
+}
+header .nav-btn--active .nav-btn__line--bottom {
+  transform: translateY(-5px) rotate(-45deg);
 }
 
 /**** Main ****/
+main {
+  position: relative;
+}
+main .nav {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 100%;
+  min-height: 20rem;
+  background-color: var(--clr-primary-700);
+  transform: translateX(100%);
+  transition: transform 250ms ease-in-out;
+}
+main .nav ul {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+  padding: var(--space-10);
+  font-size: var(--fs-2xl);
+  font-weight: var(--fw-medium);
+  opacity: 0;
+  transition: opacity 250ms ease-in-out;
+}
+main .nav ul li {
+  position: relative;
+}
+main .nav ul li::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  background-color: var(--clr-neutral-0);
+  transform-origin: left;
+  transform: scaleX(0);
+  transition: transform 150ms ease-in-out;
+}
+main .nav ul li:hover::before {
+  transform: scaleX(1);
+}
+main .nav--open {
+  transform: translateX(0);
+}
+main .nav--open ul {
+  opacity: 1;
+}
+main .mask {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background-color: var(--clr-overlay-bg);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 250ms ease-in-out;
+}
+main .mask--open {
+  opacity: 1;
+  pointer-events: all;
+}
+
 .sections {
   display: grid;
   grid-template-columns: 1fr;
