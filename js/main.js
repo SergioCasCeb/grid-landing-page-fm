@@ -5,7 +5,7 @@ const body = document.querySelector('body');
 
 navBtn.addEventListener('click', () => {
     navBtn.classList.toggle('nav-btn--active');
-    navigation.classList.toggle('nav--open');
+    navigation.classList.toggle('mobile-nav--open');
     mask.classList.toggle('mask--open');
     body.classList.toggle('no-scroll');
 });
