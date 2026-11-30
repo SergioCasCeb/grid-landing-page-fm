@@ -28,8 +28,9 @@ video {
 
 html {
   hanging-punctuation: first last;
-  color-scheme: light dark;
+  color-scheme: only light;
   overflow-x: hidden;
+  overflow-y: auto;
 }
 
 h1,
@@ -179,32 +180,27 @@ a {
   /* 1440px */
 }
 
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
 body {
   min-height: 100vh;
   min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
   background-color: var(--clr-primary-700);
   font-family: var(--ff-primary);
   font-size: var(--fs-md);
   color: var(--clr-neutral-0);
   line-height: var(--lh-normal);
   overflow-x: hidden;
-}
-
-footer {
-  display: flex;
-  flex-direction: column;
-  align-items: start;
-  justify-content: start;
-  padding: var(--space-3) var(--space-6);
-  font-size: var(--fs-xs);
-}
-footer a {
-  color: var(--clr-neutral-200);
-  text-decoration: none;
-}
-footer a:hover {
-  text-decoration: underline;
-  color: var(--clr-neutral-0);
+  overflow-y: auto;
 }
 
 /*** Utilities ***/

@@ -29,7 +29,8 @@
       <div class="logo__circle"></div>
       <div class="logo__text">Bridge Collective</div>
     </div>
-    <button class="nav-btn" type="button" aria-label="Toggle navigation" id="nav-btn">
+    <button class="nav-btn" type="button" aria-label="Toggle navigation" aria-controls="navigation"
+      aria-expanded="false" id="nav-btn">
       <div class="nav-btn__line nav-btn__line--top"></div>
       <div class="nav-btn__line nav-btn__line--bottom"></div>
     </button>
@@ -43,24 +44,23 @@
       </ul>
     </nav>
   </header>
-  <main>
+  <main id="main">
     <div class="mask" id="mask"></div>
-
     <div class="container sections">
       <section class="info-section info-section--main">
-        <a href="#" class="info-section__link">
+        <div class="main-content">
           <h1 class="info-section__title">A classroom for every child.</h1>
           <p class="info-section__sub-title">We fund the schools, train the teachers, and measure what works - so
             every
             child we reach today becomes a graduate tomorrow.</p>
-        </a>
+        </div>
       </section>
 
       <section class="info-section info-section--secondary">
         <a href="#" class="info-section__link">
           <div class="info-section__header">
             <div class="icon">
-              <img src="./assets/images/icon-sparkle.svg" alt="Sparkle icon" class="icon__img">
+              <img src="./assets/images/icon-sparkle.svg" alt="" class="icon__img">
             </div>
             <div class="stats">2.4M</div>
           </div>
@@ -75,7 +75,7 @@
         <a href="#" class="info-section__link">
           <div class="info-section__header">
             <div class="icon">
-              <img src="./assets/images/icon-plus.svg" alt="Plus icon" class="icon__img">
+              <img src="./assets/images/icon-plus.svg" alt="" class="icon__img">
             </div>
             <div class="stats">1,284</div>
           </div>
@@ -90,7 +90,7 @@
         <a href="#" class="info-section__link">
           <div class="info-section__header">
             <div class="icon">
-              <img src="./assets/images/icon-arrow-right.svg" alt="Arrow right icon" class="icon__img">
+              <img src="./assets/images/icon-arrow-right.svg" alt="" class="icon__img">
             </div>
             <div class="stats">38K</div>
           </div>
@@ -105,7 +105,7 @@
         <a href="#" class="info-section__link">
           <div class="info-section__header">
             <div class="icon">
-              <img src="./assets/images/icon-trending-up.svg" alt="Trending up icon" class="icon__img">
+              <img src="./assets/images/icon-trending-up.svg" alt="" class="icon__img">
             </div>
             <div class="stats">3.1x</div>
           </div>
@@ -117,11 +117,13 @@
       </section>
     </div>
   </main>
-  <footer>
+  <footer id="footer">
     <p>&copy; 2026 Bridge Collective</p>
+    <p>Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank" rel="noopener">Frontend
+        Mentor</a>.</p>
+    <p>Coded by <a href="https://github.com/SergioCasCeb" rel="noopener" target="_blank">Sergio Eduardo Castro
+        Ceballos</a>.</p>
     <p>Registered charity 12345678</p>
-    <p>Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>.</p>
-    <p>Coded by <a href="https://github.com/SergioCasCeb">Sergio Eduardo Castro Ceballos</a>.</p>
   </footer>
 </body>
 
