@@ -28,7 +28,7 @@ video {
 
 html {
   hanging-punctuation: first last;
-  color-scheme: light dark;
+  color-scheme: only light;
   overflow-x: hidden;
   overflow-y: auto;
 }
@@ -257,23 +257,17 @@ header .nav-btn__line {
   transform-origin: center;
   translate: 0;
   rotate: 0deg;
-  transition:
-    rotate 125ms ease-in-out,
-    125ms translate 125ms ease-in-out;
+  transition: rotate 125ms ease-in-out, 125ms translate 125ms ease-in-out;
 }
 header .nav-btn--active .nav-btn__line--top {
   translate: 0 4px;
   rotate: 45deg;
-  transition:
-    translate 125ms ease-in-out,
-    125ms rotate 125ms ease-in-out;
+  transition: translate 125ms ease-in-out, 125ms rotate 125ms ease-in-out;
 }
 header .nav-btn--active .nav-btn__line--bottom {
   translate: 0 -4px;
   rotate: -45deg;
-  transition:
-    translate 125ms ease-in-out,
-    125ms rotate 125ms ease-in-out;
+  transition: translate 125ms ease-in-out, 125ms rotate 125ms ease-in-out;
 }
 header .mobile-nav {
   position: absolute;
@@ -288,9 +282,7 @@ header .mobile-nav {
   background-color: var(--clr-primary-700);
   transform: translateX(100%);
   visibility: hidden;
-  transition:
-    transform 250ms ease-in-out,
-    visibility 0s linear 250ms;
+  transition: transform 250ms ease-in-out, visibility 0s linear 250ms;
   z-index: 2;
 }
 header .mobile-nav ul {
@@ -323,16 +315,13 @@ header .mobile-nav ul li a::before {
   transform: scaleX(0);
   transition: transform 150ms ease-in-out;
 }
-header .mobile-nav ul li a:hover::before,
-header .mobile-nav ul li a:focus-visible::before {
+header .mobile-nav ul li a:hover::before, header .mobile-nav ul li a:focus-visible::before {
   transform: scaleX(1);
 }
 header .mobile-nav--open {
   transform: translateX(0);
   visibility: visible;
-  transition:
-    transform 250ms ease-in-out,
-    visibility 0s linear 0s;
+  transition: transform 250ms ease-in-out, visibility 0s linear 0s;
 }
 header .mobile-nav--open ul {
   opacity: 1;
@@ -371,8 +360,7 @@ main .mask--open {
   border-bottom: var(--border-sm) solid var(--clr-primary-400);
   padding: var(--space-14) var(--space-8);
 }
-.sections .info-section:hover,
-.sections .info-section:has(.info-section__link:focus-visible) {
+.sections .info-section:hover, .sections .info-section:has(.info-section__link:focus-visible) {
   background-color: var(--clr-primary-600);
 }
 .sections .info-section__link {
@@ -497,8 +485,7 @@ footer a:hover {
   .sections .info-section:nth-child(5) {
     grid-area: secondary-4;
   }
-  .sections .info-section:nth-child(2),
-  .sections .info-section:nth-child(4) {
+  .sections .info-section:nth-child(2), .sections .info-section:nth-child(4) {
     border-right: var(--border-sm) solid var(--clr-primary-400);
   }
   footer {
@@ -524,4 +511,25 @@ footer a:hover {
   .sections .info-section--main .main-content {
     justify-content: center;
   }
-} /*# sourceMappingURL=style.css.map */
+}
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 0;
+  }
+  nav,
+  header,
+  footer {
+    display: none !important;
+  }
+  body {
+    background-color: var(--clr-primary-600);
+    color: var(--clr-neutral-0);
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  main,
+  section {
+    background-color: var(--clr-primary-600);
+  }
+}/*# sourceMappingURL=style.css.map */
