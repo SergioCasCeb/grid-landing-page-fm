@@ -511,25 +511,4 @@ footer a:hover {
   .sections .info-section--main .main-content {
     justify-content: center;
   }
-}
-@media print {
-  @page {
-    size: A4 portrait;
-    margin: 0;
-  }
-  nav,
-  header,
-  footer {
-    display: none !important;
-  }
-  body {
-    background-color: var(--clr-primary-600);
-    color: var(--clr-neutral-0);
-    -webkit-print-color-adjust: exact;
-    print-color-adjust: exact;
-  }
-  main,
-  section {
-    background-color: var(--clr-primary-600);
-  }
 }/*# sourceMappingURL=style.css.map */
