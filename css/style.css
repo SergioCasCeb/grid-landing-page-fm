@@ -244,7 +244,7 @@ header .nav-btn {
   justify-content: center;
   gap: var(--space-1-5);
   border-radius: var(--radius-sm);
-  border: none;
+  border: 1px solid transparent;
   background-color: transparent;
   cursor: pointer;
   transition: border-color 150ms ease-in-out;
@@ -258,6 +258,9 @@ header .nav-btn__line {
   translate: 0;
   rotate: 0deg;
   transition: rotate 125ms ease-in-out, 125ms translate 125ms ease-in-out;
+}
+header .nav-btn:hover {
+  border: 1px solid var(--clr-neutral-200);
 }
 header .nav-btn--active .nav-btn__line--top {
   translate: 0 4px;

@@ -32,29 +32,31 @@ document.addEventListener('keydown', (event) => {
     }
 });
 
-navigation.addEventListener('keydown', (event) => {
-    if (event.key !== 'Tab') return;
-    const firstEl = navLinks[0];
-    const lastEl = navLinks[navLinks.length - 1];
 
-    if (document.activeElement === lastEl && isTab(event)) {
-        // Shift focus to the first item
-        firstEl.focus();
-    }
+//Todo: Add focus trap for navigation when opened. In order to implement this, it still needs to be fixed and tested.
+// navigation.addEventListener('keydown', (event) => {
+//     if (event.key !== 'Tab') return;
+//     const firstEl = navLinks[0];
+//     const lastEl = navLinks[navLinks.length - 1];
 
-    if (document.activeElement === firstEl && isShiftTab(event)) {
-        // Shift focus to the last item
-        lastEl.focus();
-    }
-})
+//     if (document.activeElement === lastEl && isTab(event)) {
+//         // Shift focus to the first item
+//         firstEl.focus();
+//     }
 
-function isTab(event) {
-    return !event.shiftKey && event.key === 'Tab'
-}
+//     if (document.activeElement === firstEl && isShiftTab(event)) {
+//         // Shift focus to the last item
+//         lastEl.focus();
+//     }
+// })
 
-function isShiftTab(event) {
-    return event.shiftKey && event.key === 'Tab'
-}
+// function isTab(event) {
+//     return !event.shiftKey && event.key === 'Tab'
+// }
+
+// function isShiftTab(event) {
+//     return event.shiftKey && event.key === 'Tab'
+// }
 
 // Counter Animation with intersection observer to trigger when the element is in view
 if ("IntersectionObserver" in window) {
