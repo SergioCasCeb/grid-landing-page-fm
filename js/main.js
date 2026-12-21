@@ -60,7 +60,7 @@ document.addEventListener('keydown', (event) => {
 
 // Counter Animation with intersection observer to trigger when the element is in view
 if ("IntersectionObserver" in window) {
-    let counterObserver = new IntersectionObserver(function (entries, observer) {
+    const counterObserver = new IntersectionObserver(function (entries, observer) {
         entries.forEach(function (entry) {
             if (entry.isIntersecting) {
                 let counter = entry.target;
@@ -122,7 +122,7 @@ if ("IntersectionObserver" in window) {
     });
 
 
-    let stats = document.querySelectorAll('#card-stats');
+    const stats = document.querySelectorAll('.card-stats');
     stats.forEach(function (stat) {
         counterObserver.observe(stat);
     })

@@ -31,7 +31,7 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Frontend Mentor Solution](https://www.frontendmentor.io/challenges/grid-landing-page)
+- Solution URL: [Frontend Mentor Solution](https://www.frontendmentor.io/solutions/grid-landing-page-with-sass-y35Ewzv62b)
 - Live Site URL: [netlify live site](https://fm-grid-landing-page-sergio.netlify.app/)
 
 ## My process
